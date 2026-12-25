@@ -204,6 +204,7 @@ Bitcoin Cash is supported on hundreds of exchanges, these are a few.
 ### Centralized
 
 - [BitcoinVN](https://bitcoinvn.io) - Non-custodial instant exchange supporting BCH since day one, with 0-conf deposits for small amounts.
+- [Silent.Exchange](https://silent.exchange/?s=l-awbch) [[docs]](https://silent.exchange/developers) - No-account swap service with native BCH pairs, running since 2021; also on Tor and I2P.
 
 ### More decentralized
 
