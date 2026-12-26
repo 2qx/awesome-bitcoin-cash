@@ -204,6 +204,7 @@ Bitcoin Cash is supported on hundreds of exchanges, these are a few.
 ### Centralized
 
 - [BitcoinVN](https://bitcoinvn.io) - Non-custodial instant exchange supporting BCH since day one, with 0-conf deposits for small amounts.
+- [AceChange](https://www.acechange.io/) [[code]](https://github.com/cryptotrust1/ai-agent-crypto-payments) [[docs]](https://www.acechange.io/ai-agent-docs/) - Anonymous swaps between BCH and 1,900+ other cryptocurrencies without an account or ID, with an API, an MCP server and open-source SDKs for AI agents.
 
 ### More decentralized
 
