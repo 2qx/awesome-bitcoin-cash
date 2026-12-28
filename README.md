@@ -204,6 +204,7 @@ Bitcoin Cash is supported on hundreds of exchanges, these are a few.
 ### Centralized
 
 - [BitcoinVN](https://bitcoinvn.io) - Non-custodial instant exchange supporting BCH since day one, with 0-conf deposits for small amounts.
+- [StarGate](https://stargate.zone) [[docs]](https://stargate.zone/docs) - Telegram bot and Mini App to swap BCH with other coins and Telegram Stars.
 
 ### More decentralized
 
