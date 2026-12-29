@@ -151,6 +151,7 @@ All of these apps are mostly stable and active. Always check the notes of a part
 - [flipstarter](https://flipstarter.cash/) [[Introduction]](https://read.cash/@flipstarter/introducing-flipstarter-695d4d50) [[code]](https://gitlab.com/flipstarter/backend) - a crowd funding app using anyone can pay multisig transactions.
 - IPFS Flipstarter [[code]](https://gitlab.com/ipfs-flipstarter) - An IPFS flipstarter campaign site.
 - [Flipstarters on Bitcoin Cash](https://flipstarters.bitcoincash.network/#/) - An overview of active and historical flipstarters.
+- [BitcoinSOS](https://bitcoinsos.org) - People facing serious illness, accidents or disasters can publish an appeal with their own BCH address, and supporters send BCH straight to it. The site never holds the funds and takes no fee.
 
 ### Tickets
 
